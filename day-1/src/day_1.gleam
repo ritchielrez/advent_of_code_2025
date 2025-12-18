@@ -7,6 +7,10 @@ import simplifile as file
 
 pub fn part1(input file_path: String) {
   let assert Ok(input) = file.read(from: file_path)
+pub fn debug_println(output: String) {
+  let assert Ok(_) = { output <> "\n" } |> file.append(to: output_file)
+  Nil
+}
   input
   |> string.trim
   |> string.split("\n")
