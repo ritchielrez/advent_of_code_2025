@@ -12,6 +12,9 @@ pub fn debug_println(output: String) {
   let assert Ok(_) = { output <> "\n" } |> file.append(to: output_file)
   Nil
 }
+
+pub fn part1() {
+  let assert Ok(input) = file.read(from: input_file)
   input
   |> string.trim
   |> string.split("\n")
@@ -40,7 +43,11 @@ pub fn debug_println(output: String) {
   })
 }
 
+pub fn part2() {
+  let assert Ok(input) = file.read(from: input_file)
 pub fn main() -> Nil {
-  io.println("Part 1: " <> int.to_string(part1(input: "input.txt").1))
-  Nil
+  let assert Ok(_) = "" |> file.write(to: output_file)
+  debug_println("Part 1: " <> int.to_string(part1().1))
+  debug_println("Part 2: " <> int.to_string(part2().1))
+
 }
