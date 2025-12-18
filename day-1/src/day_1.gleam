@@ -5,8 +5,9 @@ import gleam/result
 import gleam/string
 import simplifile as file
 
-pub fn part1(input file_path: String) {
-  let assert Ok(input) = file.read(from: file_path)
+const output_file = "output.txt"
+const input_file = "sample.txt"
+
 pub fn debug_println(output: String) {
   let assert Ok(_) = { output <> "\n" } |> file.append(to: output_file)
   Nil
